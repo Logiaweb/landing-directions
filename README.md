@@ -1,4 +1,4 @@
-# show-me-options
+# landing-directions
 
 A Claude skill that turns a project's research and strategy into 3 landing page wireframes before anything gets built. Each option is built on a different research finding and explained by the business goal it serves, all in one clean artifact so you can pick.
 
