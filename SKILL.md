@@ -56,14 +56,14 @@ If an idea doesn't fit any type, pick the closest one (a comparison is "Features
 
 Clean and calm, in the Logiaweb look: off-white page (`var(--lw-bg)`), white cards, near-black ink, warm greys and hairlines. Three layers that look clearly different:
 
-- **The page around it** (headline, option cards, footer) uses the brand: white cards with a soft shadow (`var(--lw-shadow)`, radius 20px) on the off-white page. The chosen option card gets a 2px ink border.
+- **The page around it** (headline, option cards, footer) uses the brand: white cards with a hairline and soft shadow (`var(--lw-shadow)`, radius 20px) on the off-white page. The chosen option card gets a 2px ink border.
 - **The wireframe** is the landing page itself, on one white card: black, white and greys only, like a Relume wireframe. No brand colour, no gradients, no shadows inside it, no visual system. Its buttons stay black filled and outlined.
 - **The notes** are the commentary: a soft orange panel (background `var(--lw-soft)`, text `var(--lw-soft-ink)`, a 1px `var(--lw-soft-line)` ring, rounded corners) beside each section, below it on a phone.
 
 Rules:
 
-- **Brand:** start the file with `<meta charset="utf-8">`, and make the first line inside `<style>` exactly `LOGIAWEB_STYLE`. It brings the font (Inter Tight, `var(--lw-font)`, use it for everything), the colours (`--lw-bg`, `--lw-card`, `--lw-ink`, `--lw-mute`, `--lw-faint`, `--lw-line`, `--lw-soft`, `--lw-soft-ink`, `--lw-soft-line`, `--lw-shadow`), the orange button `.lw-cta`, the white button `.lw-ghost` and the small wordmark `.lw-mark`. Put `<p class="lw-mark">Logiaweb</p>` above the headline, in `var(--lw-mute)`. Don't write a footer: the "Made by Logiaweb" line is added when the file is saved.
-- **Headlines:** weight 600, letter-spacing about -0.03em, tight line height. In the big page headline, wrap the one or two words that matter in `<em>`: they show in the orange Instrument Serif Italic ("Three ways to get freelancers to <em>sign up.</em>"). Only there, never inside the wireframe.
+- **Brand:** start the file with `<meta charset="utf-8">`, and make the first line inside `<style>` exactly `LOGIAWEB_STYLE`. It brings the font (Inter Tight, `var(--lw-font)`, use it for everything), the monospace `var(--lw-mono)` for small labels, the colours (`--lw-bg`, `--lw-card`, `--lw-ink`, `--lw-mute`, `--lw-faint`, `--lw-line`, `--lw-soft`, `--lw-soft-ink`, `--lw-soft-line`, `--lw-shadow`), the orange button `.lw-cta`, the white button `.lw-ghost` and the small wordmark `.lw-mark`. Put `<p class="lw-mark">/ logiaweb</p>` above the headline (small monospace, like a label). Don't write a footer: the "Made by Logiaweb" line is added when the file is saved.
+- **Headlines:** weight 600, letter-spacing about -0.04em on the big headline and -0.03em on the others, tight line height. In the big page headline, wrap the one or two words that matter in `<em>`: they turn orange ("Three ways to get freelancers to <em>sign up.</em>"). That's the page's one orange highlight, never inside the wireframe.
 - **Few text sizes:** one big (page and hero headlines), one medium (option and section headlines), one body. Nothing under 15px.
 - **No small print:** no uppercase labels, no eyebrows, no section numbers, no counts ("9 sections"), no file names, no "Job / Business goal" labels.
 - **Lots of white space.** Each wireframe reads as one continuous page, with a thin grey line between sections. No boxes around sections.
@@ -101,4 +101,4 @@ End with 3 short lines, one per option: its name, the finding it's built on, and
 
 Build nothing else until the user has chosen.
 
-The Inter Tight font is by The Inter Project Authors and Instrument Serif by The Instrument Serif Project Authors, under the SIL Open Font License (assets/OFL-*.txt).
+The Inter Tight font is by The Inter Project Authors, under the SIL Open Font License (assets/OFL.txt).
