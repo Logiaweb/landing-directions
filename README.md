@@ -8,4 +8,4 @@ Copy this folder into your project's `.claude/skills/` folder (or `~/.claude/ski
 
 ## Font
 
-The Allo font is by Josh Puckett, under the SIL Open Font License (`assets/OFL.txt`).
+The page uses the Logiaweb look. The Inter Tight font is by The Inter Project Authors and Instrument Serif by The Instrument Serif Project Authors, under the SIL Open Font License (`assets/OFL-*.txt`).
